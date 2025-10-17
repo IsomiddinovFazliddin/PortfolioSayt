@@ -624,8 +624,7 @@ body.light-mode {
   .projectSection .card .image {
     padding: 50px 20px;
   }
-}
-.aboutSection .info p,
+  .aboutSection .info p,
 .aboutSection .info h3 {
   text-align: center;
 }
@@ -636,6 +635,9 @@ nav .container {
 .contactSection {
   .container {
     padding: 50px 20px;
+  }
+  h6{
+    margin-top: 40px;
   }
 }
 .contactSection .container {
@@ -651,6 +653,8 @@ nav .container {
 .heroImg img {
   max-width: 80%;
 }
+}
+
 
 @media (max-width: 480px) {
   .hero .heroInfo h1 {

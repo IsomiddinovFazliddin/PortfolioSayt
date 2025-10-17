@@ -637,34 +637,31 @@ body.light-mode .modal .modalContent {
   .projectSection .card .image {
     padding: 50px 20px;
   }
+  .aboutSection .info p,
+  .aboutSection .info h3 {
+    text-align: center;
+  }
+  nav .container {
+    gap: 20px;
+  }
+  .contactSection .container {
+    padding: 50px 20px;
+  }
+  .contactSection h6 {
+    margin-top: 40px;
+  }
+  .contactSection .container {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .contactSection form,
+  .contactSection .info {
+    width: 100%;
+  }
+  .heroImg img {
+    max-width: 80%;
+  }
 }
-.aboutSection .info p,
-.aboutSection .info h3 {
-  text-align: center;
-}
-
-nav .container {
-  gap: 20px;
-}
-
-.contactSection .container {
-  padding: 50px 20px;
-}
-
-.contactSection .container {
-  flex-direction: column;
-  gap: 30px;
-}
-
-.contactSection form,
-.contactSection .info {
-  width: 100%;
-}
-
-.heroImg img {
-  max-width: 80%;
-}
-
 @media (max-width: 480px) {
   .hero .heroInfo h1 {
     font-size: 36px;
